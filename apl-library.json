@@ -1,0 +1,20 @@
+{
+  "name": "python_twitter",
+  "package": "python-twitter",
+  "version": "1.0.0",
+  "title": "مكتبة python_twitter — مكتبة twitter للغة APL للغة APL",
+  "description": "مكتبة twitter للغة APL. كلمات عربية للغة APL تلف حزمة twitter.",
+  "entry": "python_twitter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-twitter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_twitter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_twitter"
+}
